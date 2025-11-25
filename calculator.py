@@ -19,7 +19,7 @@ def divide(a, b):
     return a / b
 
 def main():
-    print("Simple Calculator")
+    print("Basic Calculator v1.0")
     print("1. Add")
     print("2. Subtract")
     print("3. Multiply")
